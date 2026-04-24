@@ -1,0 +1,11 @@
+release/main.o
+release/CityManager.o
+release/CityMapWidget.o
+release/DashboardPanel.o
+release/ParkingZone.o
+release/Sensor.o
+release/TrafficLight.o
+release/Vehicle.o
+release/moc_CityManager.o
+release/moc_CityMapWidget.o
+release/moc_DashboardPanel.o

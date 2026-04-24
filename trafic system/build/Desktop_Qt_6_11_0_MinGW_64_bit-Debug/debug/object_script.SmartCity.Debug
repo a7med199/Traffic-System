@@ -1,0 +1,11 @@
+debug/main.o
+debug/CityManager.o
+debug/CityMapWidget.o
+debug/DashboardPanel.o
+debug/ParkingZone.o
+debug/Sensor.o
+debug/TrafficLight.o
+debug/Vehicle.o
+debug/moc_CityManager.o
+debug/moc_CityMapWidget.o
+debug/moc_DashboardPanel.o
